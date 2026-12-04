@@ -47,16 +47,16 @@
       "notes": "Verified 2026-09-29: 'All data is released to the Public Domain.' Download from https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv",
       "cadence": "monthly",
       "refresh": "auto",
-      "retrievedAt": "2026-11-03",
-      "upstreamVersion": "e86a650a968ba239a1288f96c05fcb80688e77a6",
-      "checkedAt": "2026-11-03T12:51:20.913Z",
+      "retrievedAt": "2026-12-04",
+      "upstreamVersion": "a61474221b74d1acec6871f8fd18303127723c98",
+      "checkedAt": "2026-12-04T06:01:55.319Z",
       "upstream": {
         "method": "github",
         "url": "https://api.github.com/repos/davidmegginson/ourairports-data/commits/main"
       },
       "downloadUrl": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv",
-      "contentSha256": "6852f06007ec1154256faff98edb8bbfbbce93fdb279525940864f07e9d90b32",
-      "downloadEtag": "W/\"a56d874f769b543b5f6d65865e761183a71e08ffc795b5e7c338d6c63a7bfe99\""
+      "contentSha256": "6daf3cc78c5406332644d1240664c9dc61102306640e2fcffbe553b66f892407",
+      "downloadEtag": "W/\"24c1807017d0137a34ea2fae5ad2650a3dc39260565db1a78dee5537416c5628\""
     },
     {
       "id": "tar1090-db",
@@ -70,16 +70,16 @@
       "notes": "Download: https://github.com/wiedehopf/tar1090-db/raw/refs/heads/csv/aircraft.csv.gz — derived from Mictronics/aircraft-database, whose exports are made available under the Open Data Commons Attribution License (ODC-By-1.0).",
       "cadence": "monthly",
       "refresh": "auto",
-      "retrievedAt": "2026-11-03",
-      "upstreamVersion": "512e1802380e7fb131ac2dec47e910ea91dd652b",
-      "checkedAt": "2026-11-03T12:51:22.918Z",
+      "retrievedAt": "2026-12-04",
+      "upstreamVersion": "f8ae9ac90d6e1a83c550bf695e4bea231f706a87",
+      "checkedAt": "2026-12-04T06:01:57.970Z",
       "upstream": {
         "method": "github",
         "url": "https://api.github.com/repos/wiedehopf/tar1090-db/commits/csv"
       },
       "downloadUrl": "https://github.com/wiedehopf/tar1090-db/raw/refs/heads/csv/aircraft.csv.gz",
-      "contentSha256": "d03f777b4bea23e67a4b880f90172d61e1e6bd73bb32815dbeb44b613b1a089a",
-      "downloadEtag": "W/\"a849a9f3844e6a934548d0a336c52d781a2067ec456fdf571b6cfa0b47c20fb5\""
+      "contentSha256": "b69cdc4b6ef0d6675709d913936902166b1539d8c83b6bbc949f9c0ea1781573",
+      "downloadEtag": "W/\"9afadd50415a99fbe7cd8b97a1aa1b821827d746050c7735fed60b8bc1bc2e35\""
     },
     {
       "id": "pdok-brt",
